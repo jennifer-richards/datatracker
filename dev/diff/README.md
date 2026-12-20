@@ -1,4 +1,4 @@
-# Datatracker Diff Tool
+npm install <package-name>
 
 This tool facilitates testing 2 different datatracker instances (with their own database) and look for changes using the diff tool. Everything runs in docker containers.
 
